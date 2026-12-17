@@ -196,7 +196,7 @@
   };
 
   const CREATORS = [
-    { username: 'eyadgamal', name: 'Eyad Gamal', roleAr: 'مهندس برمجيات · CodeAlpha', roleEn: 'Software Engineer · CodeAlpha', pass: 'Password123', color: '#e11d48' },
+    { username: 'eyadgamal', name: 'Eyad Gamal', roleAr: 'مهندس برمجيات', roleEn: 'Software Engineer', pass: 'Password123', color: '#e11d48' },
     { username: 'salma', name: 'Salma Hassan', roleAr: 'مصممة واجهات UI/UX', roleEn: 'Staff UI/UX Designer', pass: 'Password123', color: '#38bdf8' },
     { username: 'omar', name: 'Omar Khaled', roleAr: 'مهندس Backend ومشرف', roleEn: 'Backend Engineer · Mod', pass: 'Password123', color: '#10b981' },
     { username: 'mariam', name: 'Mariam Adel', roleAr: 'مصورة فوتوغرافية', roleEn: 'Visual Photographer', pass: 'Password123', color: '#f59e0b' },
@@ -596,7 +596,7 @@
         </section>
 
         <footer class="lp-footer">
-          <div><b>PULSE // SOCIAL</b> · CodeAlpha Task 2 Social Media Platform</div>
+          <div><b>PULSE // SOCIAL</b> · Social Media Platform</div>
           <div>60-30-10 Design System · RFC 7914 Scrypt · Real-Time WebSockets</div>
         </footer>
       </div>
