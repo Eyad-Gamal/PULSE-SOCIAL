@@ -1924,7 +1924,7 @@
           <a href="#/messages" style="font-size:12px;color:var(--accent);font-weight:700">Inbox &rarr;</a>
         </div>
         <div id="sidebar-dm-list"></div>
-        <div class="sidebar-foot">PULSE // SOCIAL · 60-30-10 Design · CodeAlpha Task 2</div>
+        <div class="sidebar-foot">PULSE // SOCIAL · 60-30-10 Design</div>
       </div>
     `;
 
@@ -2155,7 +2155,7 @@
               <div class="avatar avatar-36">EG</div>
               <div>
                 <div style="font-weight:700;font-size:13.5px">Eyad Gamal <span class="status-dot" style="margin-left:4px"></span></div>
-                <div style="color:var(--text-faint);font-size:11.5px">@eyadgamal · CodeAlpha Task 2</div>
+                <div style="color:var(--text-faint);font-size:11.5px">@eyadgamal</div>
               </div>
             </div>
             <div class="auth-showcase-quote">
