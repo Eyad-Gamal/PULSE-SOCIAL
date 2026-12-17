@@ -25,7 +25,7 @@ const SPOOFED_MALICIOUS_IMAGE_BASE64 =
 
 async function runTests() {
   console.log('================================================================');
-  console.log('🛡️ CodeAlpha Social Media Platform — Functional & Security Suite');
+  console.log('🛡️ PULSE // SOCIAL — Functional & Security Suite');
   console.log('================================================================\n');
 
   // Ensure DB is seeded with demo data
@@ -116,7 +116,7 @@ async function runTests() {
       method: 'POST',
       body: {
         username: usernameA,
-        email: `${usernameA}@codealpha.tech`,
+        email: `${usernameA}@example.com`,
         full_name: 'Alice Security',
         password: 'UltraStrong!2026#Alice',
         bio: 'Testing security architecture'
@@ -137,7 +137,7 @@ async function runTests() {
       method: 'POST',
       body: {
         username: usernameA,
-        email: `other_${usernameA}@codealpha.tech`,
+        email: `other_${usernameA}@example.com`,
         full_name: 'Duplicate User',
         password: 'UltraStrong!2026#Dup'
       }
@@ -149,7 +149,7 @@ async function runTests() {
       method: 'POST',
       body: {
         username: usernameB,
-        email: `${usernameB}@codealpha.tech`,
+        email: `${usernameB}@example.com`,
         full_name: 'Bob Realtime',
         password: 'UltraStrong!2026#Bob'
       }
@@ -166,7 +166,7 @@ async function runTests() {
       method: 'POST',
       body: {
         username: lockUser,
-        email: `${lockUser}@codealpha.tech`,
+        email: `${lockUser}@example.com`,
         full_name: 'Lockout Target',
         password: 'ValidLockPassword#2026'
       }
@@ -279,7 +279,7 @@ async function runTests() {
       method: 'POST',
       token: userBToken,
       body: {
-        content_text: 'Hello #CodeAlpha from Bob! <img src=x onerror=alert(1)>',
+        content_text: 'Hello #PulseSocial from Bob! <img src=x onerror=alert(1)>',
         image_base64: VALID_PNG_BASE64
       }
     });
@@ -300,7 +300,7 @@ async function runTests() {
     const ownerEdit = await request(`/api/v1/posts/${createdPostId}`, {
       method: 'PUT',
       token: userBToken,
-      body: { content_text: 'Updated post by Bob! #CodeAlpha #Verified' }
+      body: { content_text: 'Updated post by Bob! #PulseSocial #Verified' }
     });
     assert.equal(ownerEdit.status, 200);
     assert.ok(ownerEdit.data.post.content_text.includes('#Verified'));
