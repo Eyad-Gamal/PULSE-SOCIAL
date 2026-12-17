@@ -151,7 +151,7 @@ app.get('/api/v1/health', (req, res) => {
   res.json({
     success: true,
     status: 'healthy',
-    platform: 'PULSE // SOCIAL — CodeAlpha Enterprise Edition',
+    platform: 'PULSE // SOCIAL — Enterprise Edition',
     security: {
       passwordKdf: 'RFC-7914-Scrypt+HMAC-SHA256-Pepper',
       auth: 'JWT-HS256-with-JTI-Revocation+HttpOnly-SameSite-Cookies',
@@ -229,7 +229,7 @@ if (require.main === module) {
   }
 
   server.listen(PORT, () => {
-    console.log(`CodeAlpha Social Media Platform running on http://localhost:${PORT}`);
+    console.log(`PULSE // SOCIAL running on http://localhost:${PORT}`);
   });
 }
 
