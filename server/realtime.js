@@ -331,7 +331,7 @@ class RealtimeHub {
   extractCookieToken(req) {
     const rawCookie = req.headers.cookie;
     if (!rawCookie) return null;
-    const match = rawCookie.match(/(?:^|;\s*)codealpha_token=([^;]+)/);
+    const match = rawCookie.match(/(?:^|;\s*)pulse_social_token=([^;]+)/);
     return match ? decodeURIComponent(match[1]) : null;
   }
 
