@@ -1,7 +1,7 @@
 {
-  "name": "codealpha-social-media-platform",
+  "name": "pulse-social",
   "version": "1.0.0",
-  "description": "CodeAlpha Task 2: Secure Mini Social Media Platform with Real-Time Live Chat (WhatsApp/Instagram DM style), Optimistic UI, RBAC, and Multi-Layer API Security",
+  "description": "Secure Mini Social Media Platform with Real-Time Live Chat (WhatsApp/Instagram DM style), Optimistic UI, RBAC, and Multi-Layer API Security",
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
@@ -10,7 +10,6 @@
     "test:load": "node tests/load-test.js"
   },
   "keywords": [
-    "codealpha",
     "social-media",
     "express",
     "sqlite",
@@ -19,7 +18,6 @@
     "jwt",
     "security"
   ],
-  "author": "CodeAlpha",
   "license": "MIT",
   "dependencies": {
     "bcryptjs": "^2.4.3",
