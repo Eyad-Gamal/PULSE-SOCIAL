@@ -8,7 +8,7 @@
 
 (() => {
   const state = {
-    token: localStorage.getItem('codealpha_token') || null,
+    token: localStorage.getItem('pulse_social_token') || null,
     currentUser: null,
     route: { name: 'home', params: {} },
     feeds: {}, // keyed by feedKey: { posts, page, hasMore, loading }
@@ -2243,7 +2243,7 @@
             body: { identifier, password }
           });
           state.token = res.token;
-          localStorage.setItem('codealpha_token', res.token);
+          localStorage.setItem('pulse_social_token', res.token);
           state.currentUser = res.user;
           state.unreadNotifs = res.user.unread_notifications || 0;
           state.unreadMessages = res.user.unread_messages || 0;
@@ -2278,7 +2278,7 @@
           body: payload
         });
         state.token = res.token;
-        localStorage.setItem('codealpha_token', res.token);
+        localStorage.setItem('pulse_social_token', res.token);
         state.currentUser = res.user;
         state.unreadNotifs = res.user.unread_notifications || 0;
         state.unreadMessages = res.user.unread_messages || 0;
@@ -2331,7 +2331,7 @@
     try {
       await apiRequest('/auth/logout', { method: 'POST' });
     } catch (_) {}
-    localStorage.removeItem('codealpha_token');
+    localStorage.removeItem('pulse_social_token');
     state.token = null;
     state.currentUser = null;
     state.feeds = {};
@@ -2357,7 +2357,7 @@
                 body: { identifier, password }
               });
               state.token = res.token;
-              localStorage.setItem('codealpha_token', res.token);
+              localStorage.setItem('pulse_social_token', res.token);
               state.currentUser = res.user;
               state.unreadNotifs = res.user.unread_notifications || 0;
               state.unreadMessages = res.user.unread_messages || 0;
@@ -2442,7 +2442,7 @@
         state.unreadMessages = res.user.unread_messages || 0;
         connectRealtime();
       } catch (_) {
-        localStorage.removeItem('codealpha_token');
+        localStorage.removeItem('pulse_social_token');
         state.token = null;
         state.currentUser = null;
       }
