@@ -2,8 +2,8 @@ const crypto = require('node:crypto');
 const { db } = require('../db');
 
 // High-entropy server secrets (configurable via env, with deterministic fallback per process or key file)
-const SECRET_PEN_PEPPER = process.env.PASSWORD_PEPPER || 'CodeAlpha-Layered-Pepper-2026-v1-HighEntropyKey!98#';
-const JWT_SECRET = process.env.JWT_SECRET || 'CodeAlpha-JWT-Signing-Key-2026-HS256-UltraSecureSecretKey!@77';
+const SECRET_PEN_PEPPER = process.env.PASSWORD_PEPPER || 'PULSE_SOCIAL_DEMO_ONLY_PASSWORD_PEPPER_DO_NOT_USE_IN_PRODUCTION';
+const JWT_SECRET = process.env.JWT_SECRET || 'PULSE_SOCIAL_DEMO_ONLY_JWT_SECRET_DO_NOT_USE_IN_PRODUCTION';
 const JWT_EXPIRES_IN_SECONDS = 24 * 60 * 60; // 24 hours
 
 // Common compromised passwords blocklist

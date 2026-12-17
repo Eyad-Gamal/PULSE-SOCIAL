@@ -232,7 +232,7 @@ router.delete('/account', requireAuth, (req, res) => {
 
     cache.invalidatePrefix('profile:');
     cache.invalidatePrefix('explore:');
-    res.clearCookie('codealpha_token', { path: '/' });
+    res.clearCookie('pulse_social_token', { path: '/' });
     logAuditEvent(null, 'ACCOUNT_SELF_DELETED', req.ip, { username: userRecord.username });
 
     return res.json({

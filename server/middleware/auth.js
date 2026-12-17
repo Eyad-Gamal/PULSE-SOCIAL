@@ -2,7 +2,7 @@ const { db } = require('../db');
 const { verifyJwt, logAuditEvent } = require('../utils/security');
 
 /**
- * Extracts JWT token from Authorization: Bearer <token> header or HttpOnly cookie `codealpha_token`
+ * Extracts JWT token from Authorization: Bearer <token> header or HttpOnly cookie `pulse_social_token`
  */
 function extractToken(req) {
   const authHeader = req.headers.authorization || req.headers.Authorization;
@@ -10,12 +10,12 @@ function extractToken(req) {
     const token = authHeader.slice(7).trim();
     if (token) return token;
   }
-  if (req.cookies && req.cookies.codealpha_token) {
-    return req.cookies.codealpha_token;
+  if (req.cookies && req.cookies.pulse_social_token) {
+    return req.cookies.pulse_social_token;
   }
   const rawCookie = req.headers.cookie;
   if (rawCookie) {
-    const match = rawCookie.match(/(?:^|;\s*)codealpha_token=([^;]+)/);
+    const match = rawCookie.match(/(?:^|;\s*)pulse_social_token=([^;]+)/);
     if (match) return decodeURIComponent(match[1]);
   }
   return null;

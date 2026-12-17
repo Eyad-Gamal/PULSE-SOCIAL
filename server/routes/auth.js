@@ -29,7 +29,7 @@ const MAX_FAILED_ATTEMPTS = 5;
 const LOCKOUT_DURATION_MS = 15 * 60 * 1000; // 15 minutes lockout
 
 function setAuthCookie(res, token) {
-  res.cookie('codealpha_token', token, {
+  res.cookie('pulse_social_token', token, {
     httpOnly: true,
     sameSite: 'strict',
     secure: process.env.NODE_ENV === 'production',
@@ -272,7 +272,7 @@ router.post('/logout', requireAuth, (req, res) => {
     if (req.tokenPayload && req.tokenPayload.jti) {
       revokeJwt(req.tokenPayload.jti, req.user.id, req.tokenPayload.exp);
     }
-    res.clearCookie('codealpha_token', { path: '/' });
+    res.clearCookie('pulse_social_token', { path: '/' });
     logAuditEvent(req.user.id, 'LOGOUT', req.ip);
     return res.json({
       success: true,
