@@ -2,7 +2,7 @@
 
 # ⚡ PULSE // SOCIAL
 ### Enterprise-Grade Mini Social Media Platform & Real-Time Live Messenger
-**CodeAlpha Task 2 — Full-Stack Architecture · Zero-Trust Security · 60-30-10 Design System · Interactive 3D Landing Page**
+**Full-Stack Architecture · Zero-Trust Security · 60-30-10 Design System · Interactive 3D Landing Page**
 
 [![Node.js](https://img.shields.io/badge/Node.js-v24%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Express.js](https://img.shields.io/badge/Express.js-REST_API_v1-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
@@ -28,7 +28,7 @@
 
 ## 🌐 Executive Overview | نظرة عامة على المشروع
 
-**PULSE // SOCIAL** is a production-engineered social networking platform built for **CodeAlpha Task 2 (`CodeAlpha_SocialMediaPlatform`)**. It combines a personalized social graph timeline, zero-latency optimistic UI updates, an interactive **3D Bilingual (Arabic/English) Landing Page**, and a full-duplex **WhatsApp / Instagram Direct-style Live Messenger**—hardened with multi-layer cryptography and high-concurrency scaling primitives.
+**PULSE // SOCIAL** is a production-engineered social networking platform. It combines a personalized social graph timeline, zero-latency optimistic UI updates, an interactive **3D Bilingual (Arabic/English) Landing Page**, and a full-duplex **WhatsApp / Instagram Direct-style Live Messenger**—hardened with multi-layer cryptography and high-concurrency scaling primitives.
 
 > **🇪🇬 نبذة بالعربية:**
 > منصة تواصل اجتماعي متكاملة تجمع بين تغذية أخبار مخصصة بسرعة `O(1)` عبر نظام `Cursor Pagination`، وتحديثات واجهة لحظية (`Optimistic UI`) مع محرك مؤثرات بصرية وصوتية (`PulseFX`)، ونظام محادثات فوري (`Live Chat`) عبر `WebSockets` يحاكي **WhatsApp و Instagram Direct**، بالإضافة إلى صفحة هبوط تفاعلية ثلاثية الأبعاد (`3D Landing Page`) تدعم اللغتين العربية (`RTL`) والإنجليزية (`LTR`)، مع بنية أمنية وإنتاجية متكاملة (`Scrypt + Pepper`، `Cache-Aside`، `Background Queues + DLQ`، `Docker + Nginx Load Balancer`).
@@ -199,7 +199,7 @@ erDiagram
 ## 📂 Project Structure
 
 ```text
-CodeAlpha_SocialMediaPlatform/
+PULSE-SOCIAL/
 ├── server/
 │   ├── index.js                 # Express app, Helmet CSP, Rate Limiters, Metrics & WS attachment
 │   ├── db.js                    # SQLite WAL engine, 11-table schema, transactions & verified backups
