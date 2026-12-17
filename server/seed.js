@@ -24,7 +24,7 @@ function seedDatabase() {
       username: 'eyadgamal',
       email: 'eyad@pulse.social',
       full_name: 'Eyad Gamal',
-      bio: 'Software Engineering student | Node.js & Express | Building in public. CodeAlpha Intern.',
+      bio: 'Software Engineering Student | Node.js & Express | Building in public.',
       role: 'member',
       hash: memberHash,
       age: '-180 days'
@@ -85,7 +85,7 @@ function seedDatabase() {
     },
     {
       username: 'alex_rivera',
-      email: 'alex@codealpha.tech',
+      email: 'alex@pulse.social',
       full_name: 'Alex Rivera',
       bio: 'Principal Security Architect & Platform Admin. Zero-trust APIs & real-time systems.',
       role: 'admin',
@@ -141,7 +141,7 @@ function seedDatabase() {
     const posts = [
       {
         author: 'eyadgamal',
-        content: 'Just shipped Task 1 of my CodeAlpha internship: a full-stack e-commerce store with Node.js, Express, and SQLite. Atomic ACID checkout, JWT rotation, the works. On to the social media platform next. #CodeAlpha #NodeJS',
+        content: 'Just shipped a full-stack e-commerce store with Node.js, Express, and SQLite. Atomic ACID checkout, JWT rotation, the works. On to the social media platform next. #NodeJS',
         media: '',
         age: '-6 days'
       },
@@ -219,7 +219,7 @@ function seedDatabase() {
       },
       {
         author: 'eyadgamal',
-        content: 'Late night coding session. The desert sky outside my window while the security and WebSocket live chat test suite goes green. #CodeAlpha #WebSockets',
+        content: 'Late night coding session. The desert sky outside my window while the security and WebSocket live chat test suite goes green. #WebSockets',
         media: '/assets/seed/post-night.png',
         age: '-12 hours'
       },
